@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --surface-base: #FAFAFA;
+  --surface-card: #FFFFFF;
+  --surface-muted: #F4F4F5;
+  --border-default: #E4E4E7;
+  --border-focus: #5B5FED;
+  --text-primary: #09090B;
+  --text-secondary: #71717A;
+  --text-muted: #A1A1AA;
+  --accent-primary: #5B5FED;
+  --accent-primary-hover: #4348D4;
+  --accent-danger: #EF4444;
+  --accent-danger-soft: #FEF2F2;
+  --status-overdue: #DC2626;
+  --status-dday: #D97706;
+  --surface-hover: #ECECED;
+  --text-on-accent: #FFFFFF;
+  --radius-card: 0.5rem;
+  --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.07);
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface-base: var(--surface-base);
+  --color-surface-card: var(--surface-card);
+  --color-surface-muted: var(--surface-muted);
+  --color-border-default: var(--border-default);
+  --color-border-focus: var(--border-focus);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-primary-hover: var(--accent-primary-hover);
+  --color-accent-danger: var(--accent-danger);
+  --color-accent-danger-soft: var(--accent-danger-soft);
+  --color-status-overdue: var(--status-overdue);
+  --color-status-dday: var(--status-dday);
+  --color-surface-hover: var(--surface-hover);
+  --color-text-on-accent: var(--text-on-accent);
+  --radius-card: var(--radius-card);
+  --shadow-card: var(--shadow-card);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--surface-base);
+  color: var(--foreground);
+}
+
+
+@keyframes toast-enter {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes toast-exit {
+  from { opacity: 1; transform: translateY(0); }
+  to   { opacity: 0; transform: translateY(-10px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toast-animated {
+    animation: none !important;
+  }
+}

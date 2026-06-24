@@ -1,0 +1,98 @@
+{
+  "agents": [
+    {
+      "agent_id": "ac0a77dc7499c3593",
+      "agent_type": "oh-my-claudecode:executor",
+      "started_at": "2026-06-21T16:16:51.562Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-06-21T16:17:32.114Z",
+      "duration_ms": 40552
+    },
+    {
+      "agent_id": "a234453833aba15ab",
+      "agent_type": "unknown",
+      "started_at": "2026-06-21T16:17:44.858Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-06-21T16:17:44.858Z",
+      "duration_ms": 0
+    },
+    {
+      "agent_id": "a88c8567db1db2b90",
+      "agent_type": "oh-my-claudecode:code-reviewer",
+      "started_at": "2026-06-21T16:22:27.425Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-06-21T16:23:41.478Z",
+      "duration_ms": 74053
+    },
+    {
+      "agent_id": "af1e2ba30b15c8561",
+      "agent_type": "unknown",
+      "started_at": "2026-06-21T16:24:42.777Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-06-21T16:24:42.777Z",
+      "duration_ms": 0
+    },
+    {
+      "agent_id": "a503e0d77208602fa",
+      "agent_type": "oh-my-claudecode:planner",
+      "started_at": "2026-06-21T16:26:07.987Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-06-21T16:28:07.873Z",
+      "duration_ms": 119886
+    },
+    {
+      "agent_id": "a3a6408d3de873689",
+      "agent_type": "unknown",
+      "started_at": "2026-06-21T16:28:33.795Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-06-21T16:28:33.795Z",
+      "duration_ms": 0
+    },
+    {
+      "agent_id": "a9d9fbbfa87763b65",
+      "agent_type": "unknown",
+      "started_at": "2026-06-21T16:30:35.826Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-06-21T16:30:35.826Z",
+      "duration_ms": 0
+    },
+    {
+      "agent_id": "ae62a07644efc356f",
+      "agent_type": "oh-my-claudecode:executor",
+      "started_at": "2026-06-21T16:32:36.821Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-06-21T16:33:55.606Z",
+      "duration_ms": 78785
+    },
+    {
+      "agent_id": "a785ddfcab4fb69e8",
+      "agent_type": "unknown",
+      "started_at": "2026-06-21T16:34:08.744Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-06-21T16:34:08.744Z",
+      "duration_ms": 0
+    },
+    {
+      "agent_id": "a78557c62f608f1e6",
+      "agent_type": "oh-my-claudecode:code-reviewer",
+      "started_at": "2026-06-21T16:34:45.826Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-06-21T16:37:38.956Z",
+      "duration_ms": 173130
+    }
+  ],
+  "total_spawned": 5,
+  "total_completed": 10,
+  "total_failed": 0,
+  "last_updated": "2026-06-21T16:37:39.059Z"
+}

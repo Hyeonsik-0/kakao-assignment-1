@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"cd /Users/hyeonsik/Desktop/my-project/week-04-오현식/backend && echo \\\"---deprecation explicit check---\\\"; .venv/bin/python -W error::DeprecationWarning -c \\\"from sqlalchemy.orm import declar...",
+  "error": "Exit code 128\n---deprecation explicit check---\nNO_DEPRECATION\n---git tracked files---\nno db/env tracked\n---git log---",
+  "timestamp": "2026-06-21T16:12:30.200Z",
+  "retry_count": 1
+}

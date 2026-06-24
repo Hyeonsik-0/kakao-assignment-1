@@ -1,0 +1,577 @@
+{
+  "updatedAt": "2026-06-24T12:22:32.787Z",
+  "missions": [
+    {
+      "id": "session:86b2146f-5849-405c-afc7-4e9778365fcc:none",
+      "source": "session",
+      "name": "none",
+      "objective": "Session mission",
+      "createdAt": "2026-06-23T05:21:59.177Z",
+      "updatedAt": "2026-06-24T12:22:32.787Z",
+      "status": "running",
+      "workerCount": 51,
+      "taskCounts": {
+        "total": 51,
+        "pending": 0,
+        "blocked": 0,
+        "inProgress": 1,
+        "completed": 50,
+        "failed": 0
+      },
+      "agents": [
+        {
+          "name": "designer:a11e396",
+          "role": "designer",
+          "ownership": "a11e39676a962f615",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-24T12:22:32.787Z"
+        },
+        {
+          "name": "planner:a2e9be1",
+          "role": "planner",
+          "ownership": "a2e9be12dc08846de",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T06:26:39.379Z"
+        },
+        {
+          "name": "executor:a9a6f23",
+          "role": "executor",
+          "ownership": "a9a6f2319441954db",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T06:32:03.587Z"
+        },
+        {
+          "name": "planner:a1d5628",
+          "role": "planner",
+          "ownership": "a1d56286d3bdb5f0e",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T07:29:46.580Z"
+        },
+        {
+          "name": "executor:a559c03",
+          "role": "executor",
+          "ownership": "a559c036ff4c19d1f",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T07:30:45.920Z"
+        },
+        {
+          "name": "code-reviewer:ac883b1",
+          "role": "code-reviewer",
+          "ownership": "ac883b1fe1a63b188",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T09:38:48.504Z"
+        },
+        {
+          "name": "planner:a74ba5d",
+          "role": "planner",
+          "ownership": "a74ba5de4e296f079",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T09:45:51.711Z"
+        },
+        {
+          "name": "executor:a11e71d",
+          "role": "executor",
+          "ownership": "a11e71d964e4503df",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T09:48:52.194Z"
+        },
+        {
+          "name": "planner:abe6f2b",
+          "role": "planner",
+          "ownership": "abe6f2b55c0bf4d39",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T09:56:10.902Z"
+        },
+        {
+          "name": "executor:ad5a155",
+          "role": "executor",
+          "ownership": "ad5a15578e85b1223",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T09:58:52.606Z"
+        },
+        {
+          "name": "code-reviewer:adc4271",
+          "role": "code-reviewer",
+          "ownership": "adc427105371db8c9",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T10:06:22.401Z"
+        },
+        {
+          "name": "executor:a156f1a",
+          "role": "executor",
+          "ownership": "a156f1ab49293578f",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T10:08:00.832Z"
+        },
+        {
+          "name": "executor:ad30b94",
+          "role": "executor",
+          "ownership": "ad30b945c049c5ff8",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T10:13:05.128Z"
+        },
+        {
+          "name": "planner:a588273",
+          "role": "planner",
+          "ownership": "a5882730094abd1ae",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T10:20:45.714Z"
+        },
+        {
+          "name": "executor:a59c481",
+          "role": "executor",
+          "ownership": "a59c48168ec0ac3f5",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T10:22:02.860Z"
+        },
+        {
+          "name": "code-reviewer:aae0781",
+          "role": "code-reviewer",
+          "ownership": "aae07813626584cd5",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T10:24:09.074Z"
+        },
+        {
+          "name": "executor:a1f27f6",
+          "role": "executor",
+          "ownership": "a1f27f65aa6a507ec",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T10:26:13.464Z"
+        },
+        {
+          "name": "planner:a9d2cbd",
+          "role": "planner",
+          "ownership": "a9d2cbd5a7e85e1bf",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T10:33:32.509Z"
+        },
+        {
+          "name": "executor:a697b2b",
+          "role": "executor",
+          "ownership": "a697b2b277fdb4b2f",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T10:34:08.917Z"
+        },
+        {
+          "name": "planner:abf2f01",
+          "role": "planner",
+          "ownership": "abf2f01c1d3a7064c",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T10:43:26.431Z"
+        },
+        {
+          "name": "executor:a784551",
+          "role": "executor",
+          "ownership": "a7845515f2aa89bf5",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T10:44:27.409Z"
+        },
+        {
+          "name": "planner:a72626e",
+          "role": "planner",
+          "ownership": "a72626eadc851a393",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T10:55:00.201Z"
+        },
+        {
+          "name": "executor:abd18a1",
+          "role": "executor",
+          "ownership": "abd18a10d7289e911",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T10:56:04.126Z"
+        },
+        {
+          "name": "code-reviewer:ab96e12",
+          "role": "code-reviewer",
+          "ownership": "ab96e12dd06e0b2ea",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T11:04:47.046Z"
+        },
+        {
+          "name": "document-specialist:a7fbe80",
+          "role": "document-specialist",
+          "ownership": "a7fbe805751821a08",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T11:10:45.217Z"
+        },
+        {
+          "name": "planner:ad1efbb",
+          "role": "planner",
+          "ownership": "ad1efbb680967c3cb",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T11:18:32.204Z"
+        },
+        {
+          "name": "analyst:ae1cb73",
+          "role": "analyst",
+          "ownership": "ae1cb739b35ba69b0",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T11:15:44.288Z"
+        },
+        {
+          "name": "executor:a876dad",
+          "role": "executor",
+          "ownership": "a876dade1008d3dba",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T12:58:37.972Z"
+        },
+        {
+          "name": "code-reviewer:a6a82c5",
+          "role": "code-reviewer",
+          "ownership": "a6a82c5025572708f",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T13:21:32.935Z"
+        },
+        {
+          "name": "executor:a717c8b",
+          "role": "executor",
+          "ownership": "a717c8b0cac31ba34",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T13:24:51.484Z"
+        },
+        {
+          "name": "planner:adead72",
+          "role": "planner",
+          "ownership": "adead72b107582e83",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T15:44:55.734Z"
+        },
+        {
+          "name": "executor:a29d779",
+          "role": "executor",
+          "ownership": "a29d779f01f0ffc81",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T15:45:59.615Z"
+        },
+        {
+          "name": "code-reviewer:a093f82",
+          "role": "code-reviewer",
+          "ownership": "a093f82be70510bd8",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T15:52:10.243Z"
+        },
+        {
+          "name": "planner:acbb225",
+          "role": "planner",
+          "ownership": "acbb225702c4e4381",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T15:52:39.398Z"
+        },
+        {
+          "name": "planner:a78e130",
+          "role": "planner",
+          "ownership": "a78e130e9d1967ce5",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T16:02:22.530Z"
+        },
+        {
+          "name": "executor:a97e64e",
+          "role": "executor",
+          "ownership": "a97e64e26486629f2",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T16:03:21.338Z"
+        },
+        {
+          "name": "planner:a172453",
+          "role": "planner",
+          "ownership": "a1724531eb4a8fd07",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T16:21:23.030Z"
+        },
+        {
+          "name": "executor:ab38c46",
+          "role": "executor",
+          "ownership": "ab38c460983fcef66",
+          "status": "running",
+          "currentStep": null,
+          "latestUpdate": null,
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T16:21:46.150Z"
+        },
+        {
+          "name": "planner:a3877e0",
+          "role": "planner",
+          "ownership": "a3877e0c4c38720d7",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T16:24:26.782Z"
+        },
+        {
+          "name": "planner:ac7ebfb",
+          "role": "planner",
+          "ownership": "ac7ebfb3263364e65",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T16:36:17.593Z"
+        },
+        {
+          "name": "analyst:ac8ce1e",
+          "role": "analyst",
+          "ownership": "ac8ce1eb20ab263ff",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T16:32:38.638Z"
+        },
+        {
+          "name": "executor:ab6432d",
+          "role": "executor",
+          "ownership": "ab6432d85644f33d1",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T16:38:13.070Z"
+        },
+        {
+          "name": "planner:adc5ba4",
+          "role": "planner",
+          "ownership": "adc5ba43c019fb91e",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T17:19:03.091Z"
+        },
+        {
+          "name": "planner:a72371d",
+          "role": "planner",
+          "ownership": "a72371d27d9c5ad49",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T17:26:55.741Z"
+        },
+        {
+          "name": "executor:ace03a3",
+          "role": "executor",
+          "ownership": "ace03a3ff01354e48",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-23T17:28:11.378Z"
+        },
+        {
+          "name": "code-simplifier:a0b68ec",
+          "role": "code-simplifier",
+          "ownership": "a0b68ec525441057f",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-24T11:09:20.291Z"
+        },
+        {
+          "name": "planner:a3c7ade",
+          "role": "planner",
+          "ownership": "a3c7ade4141b98f53",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-24T11:18:53.680Z"
+        },
+        {
+          "name": "executor:a967c2b",
+          "role": "executor",
+          "ownership": "a967c2b668475a223",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-24T11:19:55.873Z"
+        },
+        {
+          "name": "code-simplifier:a0d156e",
+          "role": "code-simplifier",
+          "ownership": "a0d156e9d8bac6a14",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-24T12:07:09.996Z"
+        },
+        {
+          "name": "planner:aa7d954",
+          "role": "planner",
+          "ownership": "aa7d9545f3155d4a7",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-24T12:15:04.084Z"
+        },
+        {
+          "name": "executor:aa0fec0",
+          "role": "executor",
+          "ownership": "aa0fec06f9c4b16d9",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-06-24T12:16:24.469Z"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "session-start:aa7d9545f3155d4a7:2026-06-24T12:12:51.479Z",
+          "at": "2026-06-24T12:12:51.479Z",
+          "kind": "update",
+          "agent": "planner:aa7d954",
+          "detail": "started planner:aa7d954",
+          "sourceKey": "session-start:aa7d9545f3155d4a7"
+        },
+        {
+          "id": "session-stop:aa7d9545f3155d4a7:2026-06-24T12:15:04.084Z",
+          "at": "2026-06-24T12:15:04.084Z",
+          "kind": "completion",
+          "agent": "planner:aa7d954",
+          "detail": "completed",
+          "sourceKey": "session-stop:aa7d9545f3155d4a7"
+        },
+        {
+          "id": "session-start:aa0fec06f9c4b16d9:2026-06-24T12:15:30.783Z",
+          "at": "2026-06-24T12:15:30.783Z",
+          "kind": "update",
+          "agent": "executor:aa0fec0",
+          "detail": "started executor:aa0fec0",
+          "sourceKey": "session-start:aa0fec06f9c4b16d9"
+        },
+        {
+          "id": "session-stop:aa0fec06f9c4b16d9:2026-06-24T12:16:24.469Z",
+          "at": "2026-06-24T12:16:24.469Z",
+          "kind": "completion",
+          "agent": "executor:aa0fec0",
+          "detail": "completed",
+          "sourceKey": "session-stop:aa0fec06f9c4b16d9"
+        },
+        {
+          "id": "session-stop:a73c074da0574a8b9:2026-06-24T12:22:32.787Z",
+          "at": "2026-06-24T12:22:32.787Z",
+          "kind": "completion",
+          "agent": "designer:a11e396",
+          "detail": "completed",
+          "sourceKey": "session-stop:a73c074da0574a8b9"
+        }
+      ]
+    }
+  ]
+}

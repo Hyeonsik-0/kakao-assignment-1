@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "entries": {
+    "79a93d4a2f8f50b95f852280616242fee1855dc99a3c75211917f55e72e95fae": {
+      "last_emitted_at_ms": 1782133029756,
+      "message": "Use parallel execution for independent tasks. Use run_in_background for long operations (npm install, builds, tests)."
+    },
+    "fe1d50a2959e687832b0c3dbea6dd51d431f21d496c26d653f9738cda51360b1": {
+      "last_emitted_at_ms": 1782133017089,
+      "message": "Spawning agent: oh-my-claudecode:code-reviewer (inherit) | Task: M-3 code review"
+    },
+    "445ed27a3872b681d98190bae61ccb84954e1bc4e140df5370be958dee776b3a": {
+      "last_emitted_at_ms": 1782132793211,
+      "message": "Verify changes work after editing. Test functionality before marking complete."
+    },
+    "466399dafa2d20f60587180bad0a07358eb7f2bce724df0ff682f038ad33f5ad": {
+      "last_emitted_at_ms": 1782132789325,
+      "message": "Read multiple files in parallel when possible for faster analysis."
+    },
+    "44406df247604dad194d7265ce3a5eff685f77fd042bb79c831560ffa068f88d": {
+      "last_emitted_at_ms": 1782132784891,
+      "message": "Spawning agent: oh-my-claudecode:executor (inherit) | Task: M-3 implementation"
+    },
+    "bcfd837307fc0c31b193243c6f54a7449b49c6a73380ef0eab24ac8046267f04": {
+      "last_emitted_at_ms": 1782132575639,
+      "message": "Spawning agent: oh-my-claudecode:planner (inherit) | Task: M-3 plan review"
+    },
+    "63014f378a19b424171381ecc1f2676fc8115a40ec8898a59e26ebc049af643c": {
+      "last_emitted_at_ms": 1782132337041,
+      "message": "Spawning agent: oh-my-claudecode:executor (inherit) | Task: M-2 리뷰 이슈 3건 수정"
+    },
+    "9120601dd5fa4c7ed799099d40ce97309fd47f6d3bff5ddee3418ff9703fde2b": {
+      "last_emitted_at_ms": 1782132146063,
+      "message": "Spawning agent: oh-my-claudecode:code-reviewer (inherit) | Task: M-2 완료 항목 분리 구현 코드 리뷰"
+    },
+    "e5307b6a99540c5d967952664d04f6b674f2e996b0a42fdee72a8674a5a4aa78": {
+      "last_emitted_at_ms": 1782131750689,
+      "message": "Spawning agent: oh-my-claudecode:executor (inherit) | Task: M-2 완료 항목 분리 구현"
+    },
+    "d511e6f1958441b0014f4a17288af7f3431dc7a9c859904cc1960374621d6a80": {
+      "last_emitted_at_ms": 1782131567112,
+      "message": "Spawning agent: oh-my-claudecode:planner (inherit) | Task: M-2 완료 항목 분리 계획 평가"
+    },
+    "2237197045ada0895df9e97cb4644face0d464a35940ea21ebdebeaf63cea714": {
+      "last_emitted_at_ms": 1782131364137,
+      "message": "Spawning agent: oh-my-claudecode:executor (inherit) | Task: M-1 D-day 버그 수정 3건 적용"
+    },
+    "5651e50175cb0ca88faea052c3c4d5805e7f2317a0186da561225647158a4951": {
+      "last_emitted_at_ms": 1782131049309,
+      "message": "Spawning agent: oh-my-claudecode:code-reviewer (inherit) | Task: M-1 D-day 구현 코드 리뷰 및 D-DAY 미표시 버그 조사"
+    },
+    "ac7f223ef9bfb72869a1753d9dfd8ea18344c688004867487fa5a5a48646c4ef": {
+      "last_emitted_at_ms": 1782130827554,
+      "message": "Spawning agent: oh-my-claudecode:executor (inherit) | Task: M-1 마감일 D-day 표현 구현"
+    },
+    "385beb162199eaeab6ef7a48e420d6ff67bf6cb19d218eb2a5ae1ba1c7d53c2a": {
+      "last_emitted_at_ms": 1782130596043,
+      "message": "Spawning agent: oh-my-claudecode:planner (inherit) | Task: M-1 마감일 표시 계획 수정"
+    },
+    "e8ed4ecb88b57b3c547ba6afa5728e45fc862866269c772dde1e623e7e784360": {
+      "last_emitted_at_ms": 1782130109050,
+      "message": "Spawning agent: oh-my-claudecode:code-reviewer (inherit) | Task: H-1~H-4 전체 구현 종합 코드 리뷰"
+    },
+    "f9efacff189382e13ab1508bf2157229adff487736a5bee578a36f4fe9e84ee0": {
+      "last_emitted_at_ms": 1782130012282,
+      "message": "Spawning agent: oh-my-claudecode:executor (inherit) | Task: H-4 Arial 폰트 제거 및 Geist 적용"
+    },
+    "db7e07cb22d9a18b1416d671b967cd0b5d82821e21c1860ccf279b8079e65785": {
+      "last_emitted_at_ms": 1782129822532,
+      "message": "Spawning agent: oh-my-claudecode:planner (inherit) | Task: H-4 globals.css 폰트 계획 검토"
+    },
+    "f761412660042681b203710368a5eaf88c25c8baada2855baad38740443b457b": {
+      "last_emitted_at_ms": 1782129758024,
+      "message": "Spawning agent: oh-my-claudecode:executor (inherit) | Task: H-3 isOverdue 버그 한 줄 수정"
+    },
+    "2b06cad683ba43cdce96b314f7fefc07085da98bfabb840524f751772b6202b9": {
+      "last_emitted_at_ms": 1782129451663,
+      "message": "Spawning agent: oh-my-claudecode:planner (inherit) | Task: H-3 구현 계획 평가 및 plan.md 반영"
+    }
+  },
+  "updated_at": "2026-06-22T12:57:09.756Z"
+}

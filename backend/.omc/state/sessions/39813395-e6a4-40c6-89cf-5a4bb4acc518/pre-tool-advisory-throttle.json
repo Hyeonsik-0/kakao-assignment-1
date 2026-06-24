@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "entries": {
+    "445ed27a3872b681d98190bae61ccb84954e1bc4e140df5370be958dee776b3a": {
+      "last_emitted_at_ms": 1782059870262,
+      "message": "Verify changes work after editing. Test functionality before marking complete."
+    },
+    "79a93d4a2f8f50b95f852280616242fee1855dc99a3c75211917f55e72e95fae": {
+      "last_emitted_at_ms": 1782059737843,
+      "message": "Use parallel execution for independent tasks. Use run_in_background for long operations (npm install, builds, tests)."
+    },
+    "466399dafa2d20f60587180bad0a07358eb7f2bce724df0ff682f038ad33f5ad": {
+      "last_emitted_at_ms": 1782059688670,
+      "message": "Read multiple files in parallel when possible for faster analysis."
+    },
+    "b19df2f897a56d1930b878f34267cbf95152ae8e99ff8f688908ce1d19d4ffd4": {
+      "last_emitted_at_ms": 1782059681932,
+      "message": "Spawning agent: oh-my-claudecode:code-reviewer (inherit) | Task: 2-1단계 actions.ts + route.ts 코드 리뷰"
+    },
+    "21147355ce7a0fe07ce50b6c8e53eff3040dff6fad47dadcf8a16e5e7f1f4c90": {
+      "last_emitted_at_ms": 1782059553869,
+      "message": "Spawning agent: oh-my-claudecode:executor (inherit) | Task: 2-1단계 actions.ts + route.ts 구현"
+    },
+    "d35912408faec7e2730216d001d2aea746695de3ab0ae66619fd624a5c7cc734": {
+      "last_emitted_at_ms": 1782059166376,
+      "message": "Spawning agent: oh-my-claudecode:planner (inherit) | Task: 2단계 프론트엔드 계획 검토 및 세분화"
+    },
+    "f5e057eb054421171e38220c15268dac656f1e0cd15fd69138c9d5b7741e0d9e": {
+      "last_emitted_at_ms": 1782058945640,
+      "message": "Spawning agent: oh-my-claudecode:code-reviewer (inherit) | Task: 1-2단계 FastAPI 엔드포인트 코드 검사"
+    },
+    "458036580a355cecd3b3a87042a91aa2db89063ea4649c45e752b205db000fbe": {
+      "last_emitted_at_ms": 1782058606917,
+      "message": "Spawning agent: oh-my-claudecode:executor (inherit) | Task: 1-2단계 FastAPI 앱 + CORS + 엔드포인트 구현"
+    }
+  },
+  "updated_at": "2026-06-21T16:37:50.262Z"
+}

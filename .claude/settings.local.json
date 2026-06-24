@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npx tsc *)",
+      "Bash(echo \"EXIT_CODE: $?\")",
+      "Bash(cat app/todos/\\\\[todoId\\\\]/page.tsx)",
+      "Bash(grep -rn \"bg-surface-base\\\\|bg-background\\\\|min-h-screen\\\\|surface-base\" app/layout.tsx app/page.tsx)"
+    ]
+  }
+}
