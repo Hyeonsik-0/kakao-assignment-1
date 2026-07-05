@@ -15,7 +15,8 @@ export default function TodoForm(props: Props) {
   const { showToast } = useToast()
 
   const [title, setTitle] = useState(mode === 'edit' ? props.todo.title : '')
-  const [deadline, setDeadline] = useState(mode === 'edit' ? (props.todo.deadline ?? '') : '')
+  const todayStr = new Date().toISOString().split('T')[0]
+  const [deadline, setDeadline] = useState(mode === 'edit' ? (props.todo.deadline ?? '') : todayStr)
   const [submitting, setSubmitting] = useState(false)
   const [errors, setErrors] = useState<{ title?: string; deadline?: string }>({})
 

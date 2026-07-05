@@ -1,10 +1,11 @@
 'use client'
 
-import { useOptimistic, useTransition, useState } from 'react'
+import { useOptimistic, useTransition, useState, useRef } from 'react'
 import Link from 'next/link'
 import { LazyMotion, domAnimation, m, MotionConfig, useReducedMotion } from 'motion/react'
 import DeleteButton from './DeleteButton'
 import { toggleTodo } from '@/app/actions'
+import { useToast } from '@/app/toast-provider'
 import { formatDeadline } from '@/app/utils/formatDeadline'
 import type { Todo } from '@/app/types'
 
@@ -39,26 +40,34 @@ type Props = { todo: Todo; today: string; applyOverdueColor: boolean }
 
 export default function TodoItem({ todo, today, applyOverdueColor }: Props) {
   const [optimisticCompleted, setOptimisticCompleted] = useOptimistic(todo.completed)
-  const [justToggled, setJustToggled] = useState(false)
+  const [pendingTarget, setPendingTarget] = useState<boolean | null>(null)
+  const displayChecked = pendingTarget ?? optimisticCompleted
   const [, startTransition] = useTransition()
   const prefersReducedMotion = useReducedMotion()
+  const busyRef = useRef(false)
+  const { showToast } = useToast()
 
   function handleToggle() {
+    if (busyRef.current || pendingTarget !== null) return  // 처리 중 재클릭 무시
+
     const next = !todo.completed
-    if (next && !prefersReducedMotion) {
-      // 체크: 먼저 애니메이션 500ms 재생 → 그 후 서버 요청
-      setJustToggled(true)
-      setTimeout(() => {
-        startTransition(async () => {
-          setOptimisticCompleted(true)
-          await toggleTodo(todo.id, true)
-        })
-      }, 500)
+    busyRef.current = true
+    if (!prefersReducedMotion) {
+      // 체크/언체크 모두 애니메이션 먼저 → onAnimationComplete에서 서버 호출
+      // busyRef 해제는 onAnimationComplete의 finally에서 수행
+      setPendingTarget(next)
     } else {
-      // 언체크 또는 reduced-motion: 즉시 서버 요청
+      // reduced-motion: 즉시 서버 호출
       startTransition(async () => {
-        setOptimisticCompleted(next)
-        await toggleTodo(todo.id, next)
+        try {
+          setOptimisticCompleted(next)
+          await toggleTodo(todo.id, next)
+        } catch {
+          setOptimisticCompleted(!next)
+          showToast('상태 변경에 실패했습니다.')
+        } finally {
+          busyRef.current = false
+        }
       })
     }
   }
@@ -68,13 +77,13 @@ export default function TodoItem({ todo, today, applyOverdueColor }: Props) {
       <button
         type="button"
         role="checkbox"
-        aria-checked={todo.completed || justToggled || optimisticCompleted}
+        aria-checked={displayChecked}
         aria-label={todo.title}
         onClick={handleToggle}
         className="relative flex-shrink-0 w-5 h-5 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-border-focus"
       >
         <span className={`absolute inset-0 rounded border-2 transition-colors duration-200 ${
-          (todo.completed || justToggled || optimisticCompleted)
+          displayChecked
             ? 'bg-accent-primary border-accent-primary'
             : 'bg-white border-border-default'
         }`} />
@@ -93,8 +102,24 @@ export default function TodoItem({ todo, today, applyOverdueColor }: Props) {
                 d="M5 10l3.5 3.5L15 7"
                 strokeDasharray="16"
                 initial={false}
-                animate={{ strokeDashoffset: (todo.completed || justToggled || optimisticCompleted) ? 0 : 16 }}
+                animate={{ strokeDashoffset: displayChecked ? 0 : 16 }}
                 transition={{ duration: 0.5, ease: [0.4, 0, 0.2, 1] }}
+                onAnimationComplete={() => {
+                  if (pendingTarget === null) return
+                  const target = pendingTarget
+                  setPendingTarget(null)
+                  startTransition(async () => {
+                    try {
+                      setOptimisticCompleted(target)
+                      await toggleTodo(todo.id, target)
+                    } catch {
+                      setOptimisticCompleted(!target)
+                      showToast('상태 변경에 실패했습니다.')
+                    } finally {
+                      busyRef.current = false
+                    }
+                  })
+                }}
               />
             </svg>
           </LazyMotion>
@@ -104,7 +129,7 @@ export default function TodoItem({ todo, today, applyOverdueColor }: Props) {
       <Link
         href={`/todos/${todo.id}`}
         className={`flex-1 hover:underline transition-colors duration-200 ${
-          (todo.completed || justToggled || optimisticCompleted) ? 'line-through text-text-muted' : 'font-medium'
+          displayChecked ? 'line-through text-text-muted' : 'font-medium'
         }`}
       >
         {todo.title}
